@@ -1,0 +1,4 @@
+*.mlx binary merge=mlAutoMerge linguist-language=MATLAB
+*.mlapp binary linguist-language=MATLAB
+*.m linguist-language=MATLAB
+*.py linguist-language=Python
